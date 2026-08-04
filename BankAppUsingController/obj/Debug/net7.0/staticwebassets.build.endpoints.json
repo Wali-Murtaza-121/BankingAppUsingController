@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "ManifestType": "Build",
+  "Endpoints": [
+    {
+      "Route": "Quiz-Answer-Sheet.3fot3upm4g.pdf",
+      "AssetFile": "Quiz-Answer-Sheet.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "531538"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"30tntZCJ52A6xrQLdnHSLzrewfcJLK4k27lYFrgDvSI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 29 Apr 2024 09:08:58 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3fot3upm4g"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-30tntZCJ52A6xrQLdnHSLzrewfcJLK4k27lYFrgDvSI="
+        },
+        {
+          "Name": "label",
+          "Value": "Quiz-Answer-Sheet.pdf"
+        }
+      ]
+    },
+    {
+      "Route": "Quiz-Answer-Sheet.pdf",
+      "AssetFile": "Quiz-Answer-Sheet.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "531538"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"30tntZCJ52A6xrQLdnHSLzrewfcJLK4k27lYFrgDvSI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 29 Apr 2024 09:08:58 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-30tntZCJ52A6xrQLdnHSLzrewfcJLK4k27lYFrgDvSI="
+        }
+      ]
+    }
+  ]
+}

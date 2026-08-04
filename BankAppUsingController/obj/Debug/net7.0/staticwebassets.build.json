@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "Hash": "Kjbzonl54mrxAwfidzBZSxc0inQ+dzKJW5Q6FckbkIE=",
+  "Source": "BankAppUsingController",
+  "BasePath": "_content/BankAppUsingController",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "BankAppUsingController\\wwwroot",
+      "Source": "BankAppUsingController",
+      "ContentRoot": "E:\\Asp.Net Core\\BankAppUsingController\\BankAppUsingController\\wwwroot\\",
+      "BasePath": "_content/BankAppUsingController",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "E:\\Asp.Net Core\\BankAppUsingController\\BankAppUsingController\\wwwroot\\Quiz-Answer-Sheet.pdf",
+      "SourceId": "BankAppUsingController",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Asp.Net Core\\BankAppUsingController\\BankAppUsingController\\wwwroot\\",
+      "BasePath": "_content/BankAppUsingController",
+      "RelativePath": "Quiz-Answer-Sheet#[.{fingerprint}]?.pdf",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "3fot3upm4g",
+      "Integrity": "30tntZCJ52A6xrQLdnHSLzrewfcJLK4k27lYFrgDvSI=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\Quiz-Answer-Sheet.pdf"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "Quiz-Answer-Sheet.3fot3upm4g.pdf",
+      "AssetFile": "E:\\Asp.Net Core\\BankAppUsingController\\BankAppUsingController\\wwwroot\\Quiz-Answer-Sheet.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "531538"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"30tntZCJ52A6xrQLdnHSLzrewfcJLK4k27lYFrgDvSI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 29 Apr 2024 09:08:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "3fot3upm4g"
+        },
+        {
+          "Name": "label",
+          "Value": "Quiz-Answer-Sheet.pdf"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-30tntZCJ52A6xrQLdnHSLzrewfcJLK4k27lYFrgDvSI="
+        }
+      ]
+    },
+    {
+      "Route": "Quiz-Answer-Sheet.pdf",
+      "AssetFile": "E:\\Asp.Net Core\\BankAppUsingController\\BankAppUsingController\\wwwroot\\Quiz-Answer-Sheet.pdf",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "531538"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "application/pdf"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"30tntZCJ52A6xrQLdnHSLzrewfcJLK4k27lYFrgDvSI=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Mon, 29 Apr 2024 09:08:58 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-30tntZCJ52A6xrQLdnHSLzrewfcJLK4k27lYFrgDvSI="
+        }
+      ]
+    }
+  ]
+}

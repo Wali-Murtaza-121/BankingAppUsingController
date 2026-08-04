@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Asp.Net Core\\BankAppUsingController\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{02D712CE-09F2-456A-9880-BC3D89387718}|BankAppUsingController\\BankAppUsingController.csproj|e:\\asp.net core\\bankappusingcontroller\\bankappusingcontroller\\controllers\\bankcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02D712CE-09F2-456A-9880-BC3D89387718}|BankAppUsingController\\BankAppUsingController.csproj|solutionrelative:bankappusingcontroller\\controllers\\bankcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{02D712CE-09F2-456A-9880-BC3D89387718}|BankAppUsingController\\BankAppUsingController.csproj|e:\\asp.net core\\bankappusingcontroller\\bankappusingcontroller\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{02D712CE-09F2-456A-9880-BC3D89387718}|BankAppUsingController\\BankAppUsingController.csproj|solutionrelative:bankappusingcontroller\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\Asp.Net Core\\BankAppUsingController\\BankAppUsingController\\Program.cs",
+              "RelativeDocumentMoniker": "BankAppUsingController\\Program.cs",
+              "ToolTip": "E:\\Asp.Net Core\\BankAppUsingController\\BankAppUsingController\\Program.cs",
+              "RelativeToolTip": "BankAppUsingController\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T15:07:16.717Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BankController.cs",
+              "DocumentMoniker": "E:\\Asp.Net Core\\BankAppUsingController\\BankAppUsingController\\Controllers\\BankController.cs",
+              "RelativeDocumentMoniker": "BankAppUsingController\\Controllers\\BankController.cs",
+              "ToolTip": "E:\\Asp.Net Core\\BankAppUsingController\\BankAppUsingController\\Controllers\\BankController.cs",
+              "RelativeToolTip": "BankAppUsingController\\Controllers\\BankController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T14:58:28.895Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

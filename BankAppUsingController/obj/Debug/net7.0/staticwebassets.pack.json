@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\Asp.Net Core\\BankAppUsingController\\BankAppUsingController\\wwwroot\\Quiz-Answer-Sheet.pdf",
+      "PackagePath": "staticwebassets\\Quiz-Answer-Sheet.pdf"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.BankAppUsingController.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.BankAppUsingController.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.build.BankAppUsingController.props",
+      "PackagePath": "build\\BankAppUsingController.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.buildMultiTargeting.BankAppUsingController.props",
+      "PackagePath": "buildMultiTargeting\\BankAppUsingController.props"
+    },
+    {
+      "Id": "obj\\Debug\\net7.0\\staticwebassets\\msbuild.buildTransitive.BankAppUsingController.props",
+      "PackagePath": "buildTransitive\\BankAppUsingController.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
